@@ -1,25 +1,31 @@
-## Teensy Sensors'
-In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sensors. This wiki page is use to document all the sensors used on the car, how they interact with the Teensy and what pins that use
+## Teensy Sensors
+In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sensors. This wiki page is used to document all the sensors used on the car, how they interact with the Teensy and what pins they use
 
 ## Teensy 4.1 Pinout
 
-| Pin No. | Pin Name | Description                                                                          | Connection                  |
-| ------- | -------- | ------------------------------------------------------------------------------------ | --------------------------- |
-| Vin     | Vin      | 5V input supply                                                                      | 5V power supply             |
-| GND     | GND      | Ground                                                                               | Ground                      |
-| 3.3V    | 3.3V     | 3.3V source for other components                                                     | 3.3V                        |
-| 10      | CS_1     | SPI - Chip Select                                                                    | Arduino Nano D10            |
-| 11      | MOSI     | SPI - Master Out Slave In                                                            | Arduino Nano D11 (COPI)     |
-| 12      | MISO     | SPI - Master In Slave Out                                                            | Arduino Nano D12 (CIPO)     |
-| 13      | SCK      | SPI - Serial Clock                                                                   | Arduino Nano D13 (SCK)      |
-| 2       | OUT2     | Digital pins to read signal from Hall Effect wheel speed sensors (Require interrupt) | Wheel speed sensor 1 output |
-| 3       | LRCLK2   | Wheel speed sensor 2 output                                                          |
-| 4       | BCLK2    | Wheel speed sensor 3 output                                                          |
-| 5       | IN2      | Wheel speed sensor 4 output                                                          |
-| 14      | A0       | Analog pins to read wiper voltage on damper sensors                                  | Damper Sensor 1 Wiper       |
-| 15      | A1       | Damper Sensor 2 Wiper                                                                |
-| 16      | A2       | Damper Sensor 3 Wiper                                                                |
-| 17      | A3       | Damper Sensor 4 Wiper                                                                |
-| 18      | A4 (SDA) | I2C - Serial Data                                                                    | WT61 SDA                    |
-| 19      | A5 (SCL) | I2C - Serial Clock                                                                   | WT61 SCL                    |
-| 40      | A16      | Analog pin to read battery voltage from 1:5 potential divider                        | 1:5 potential divider       |
+| Pin No. | Pin Name | External Connection         | Description                                                                          |
+| ------- | -------- | --------------------------- | ------------------------------------------------------------------------------------ |
+| Vin     | Vin      | 5V power supply             | Teensy's power supply                                                                |
+| GND     | GND      | Ground                      | Ground                                                                               |
+| 3.3V    | 3.3V     | 3.3V                        | 3.3V source for other components                                                     |
+| 2       | OUT2     | [Wheel sensor](###Wheel) FR             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
+| 3       | LRCLK2   | [Wheel sensor](###Wheel) FL             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
+| 4       | BCLK2    | [Wheel sensor](###Wheel) RL             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
+| 5       | IN2      | [Wheel sensor](###Wheel) RR             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
+| 10      | CS_1     | Arduino Nano D10            | SPI - Chip Select                                                                    |
+| 11      | MOSI     | Arduino Nano D11 (COPI)     | SPI - Controller Out Peripheral In                                                   |
+| 12      | MISO     | Arduino Nano D12 (CIPO)     | SPI - Controller In Peripheral Out                                                   |
+| 13      | SCK      | Arduino Nano D13 (SCK)      | SPI - Serial Clock                                                                   |
+| 14      | A0       | Damper sensor FR            | Damper sensor (Analogue)                                                             |
+| 15      | A1       | Damper sensor FL            | Damper sensor (Analogue)                                                             |
+| 16      | A2       | Damper sensor RL            | Damper sensor (Analogue)                                                             |
+| 17      | A3       | Damper sensor RR            | Damper sensor (Analogue)                                                             |
+| 18      | A4 (SDA) | [Steering wheel sensor](###Steering) (SDA) | I2C - Serial Data                                                                    |
+| 19      | A5 (SCL) | [Steering wheel sensor](###Steering) (SCL) | I2C - Serial Clock                                                                   |
+| 40      | A16      | Stepped-down 12V supply     | 1/5 of 12V Battery (Analogue)                                                        |
+
+### Wheel Sensor
+For the wheel sensor a [GS1005?](https://docs.rs-online.com/fb25/0900766b8110a251.pdf) hall-effect sensor
+
+### Steering Wheel Sensor
+For the wheel sensor a MPU6050 3-axis gyroscope is used

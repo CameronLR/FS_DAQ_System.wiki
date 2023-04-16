@@ -13,6 +13,7 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 3       | LRCLK2   | [Wheel sensor](###Wheel) FL             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
 | 4       | BCLK2    | [Wheel sensor](###Wheel) RL             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
 | 5       | IN2      | [Wheel sensor](###Wheel) RR             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
+| 7       | RX2      | [GPS] UART                  | CD-PA1616D pin 9 (TX)                                                     |
 | 10      | CS_1     | Arduino Nano D10            | SPI - Chip Select                                                                    |
 | 11      | MOSI     | Arduino Nano D11 (COPI)     | SPI - Controller Out Peripheral In                                                   |
 | 12      | MISO     | Arduino Nano D12 (CIPO)     | SPI - Controller In Peripheral Out                                                   |

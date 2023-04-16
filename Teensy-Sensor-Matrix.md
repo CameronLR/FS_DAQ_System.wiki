@@ -8,6 +8,7 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | Vin     | Vin      | 5V power supply             | Teensy's power supply                                                                |
 | GND     | GND      | Ground                      | Ground                                                                               |
 | 3.3V    | 3.3V     | 3.3V                        | 3.3V source for other components                                                     |
+| VBAT    | VBAT     | 3V coin cell                        | 3V coin cell (RTC)                                                     |
 | 2       | OUT2     | [Wheel sensor](###Wheel) FR             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
 | 3       | LRCLK2   | [Wheel sensor](###Wheel) FL             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
 | 4       | BCLK2    | [Wheel sensor](###Wheel) RL             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |

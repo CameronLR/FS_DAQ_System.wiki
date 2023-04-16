@@ -15,12 +15,14 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 5       | IN2      | [Wheel sensor](###Wheel) RR             | Wheel speed hall-effect sensor (Digital Interrupt)                                   |
 | 7       | RX2      | [GPS] UART                  | CD-PA1616D pin 9 (TX)                                                                |
 | 8       | TX2      | [GPS] UART                  | CD-PA1616D pin 10 (RX)                                                               |
-| 24      | A10      | [GPS] (I2C - Serial Clock)              | CD-PA1616D pin 14 (I2C_SCL)                                                          |
-| 25      | A11      | [GPS] (I2C - Serial Data)               | CD-PA1616D pin 15 (I2C_SDA)                                                          |
+| 24      | A10      | [GPS] I2C - Serial Clock              | CD-PA1616D pin 14 (I2C_SCL)                                                          |
+| 25      | A11      | [GPS] I2C - Serial Data               | CD-PA1616D pin 15 (I2C_SDA)                                                          |
 | 14      | A0       | Damper sensor FR            | Damper sensor (Analogue)                                                             |
 | 15      | A1       | Damper sensor FL            | Damper sensor (Analogue)                                                             |
 | 20      | A6       | Damper sensor RL            | Damper sensor (Analogue)                                                             |
 | 21      | A7       | Damper sensor RR            | Damper sensor (Analogue)                                                             |
+| 16      | A2 (SCL1)    | [Whole car gyroscope/accelerometer] (SCL)           | I2C - Serial Clock                                       |
+| 17      | A3 (SDA1)    | [Whole car gyroscope/accelerometer] (SDA)           | I2C - Serial Data                                        |
 | 18      | A4 (SDA) | [Steering wheel sensor](###Steering) (SDA) | I2C - Serial Data                                                                    |
 | 19      | A5 (SCL) | [Steering wheel sensor](###Steering) (SCL) | I2C - Serial Clock                                                                   |
 | 40      | A16      | Stepped-down 12V supply     | 1/5 of 12V Battery (Analogue)                                                        |

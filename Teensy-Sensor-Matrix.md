@@ -19,8 +19,8 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 25      | A11      | [GPS] (I2C - Serial Data)               | CD-PA1616D pin 15 (I2C_SDA)                                                          |
 | 14      | A0       | Damper sensor FR            | Damper sensor (Analogue)                                                             |
 | 15      | A1       | Damper sensor FL            | Damper sensor (Analogue)                                                             |
-| 16      | A2       | Damper sensor RL            | Damper sensor (Analogue)                                                             |
-| 17      | A3       | Damper sensor RR            | Damper sensor (Analogue)                                                             |
+| 20      | A6       | Damper sensor RL            | Damper sensor (Analogue)                                                             |
+| 21      | A7       | Damper sensor RR            | Damper sensor (Analogue)                                                             |
 | 18      | A4 (SDA) | [Steering wheel sensor](###Steering) (SDA) | I2C - Serial Data                                                                    |
 | 19      | A5 (SCL) | [Steering wheel sensor](###Steering) (SCL) | I2C - Serial Clock                                                                   |
 | 40      | A16      | Stepped-down 12V supply     | 1/5 of 12V Battery (Analogue)                                                        |

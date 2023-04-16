@@ -17,10 +17,6 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 8       | TX2      | [GPS] UART                  | CD-PA1616D pin 10 (RX)                                                               |
 | 24      | A10      | [GPS] (I2C - Serial Clock)              | CD-PA1616D pin 14 (I2C_SCL)                                                          |
 | 25      | A11      | [GPS] (I2C - Serial Data)               | CD-PA1616D pin 15 (I2C_SDA)                                                          |
-| 10      | CS_1     | Arduino Nano D10            | SPI - Chip Select                                                                    |
-| 11      | MOSI     | Arduino Nano D11 (COPI)     | SPI - Controller Out Peripheral In                                                   |
-| 12      | MISO     | Arduino Nano D12 (CIPO)     | SPI - Controller In Peripheral Out                                                   |
-| 13      | SCK      | Arduino Nano D13 (SCK)      | SPI - Serial Clock                                                                   |
 | 14      | A0       | Damper sensor FR            | Damper sensor (Analogue)                                                             |
 | 15      | A1       | Damper sensor FL            | Damper sensor (Analogue)                                                             |
 | 16      | A2       | Damper sensor RL            | Damper sensor (Analogue)                                                             |

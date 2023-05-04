@@ -26,8 +26,8 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 18      | A4 (SDA) | [Steering wheel sensor](###Steering) (SDA) | I2C - Serial Data                                                                    |
 | 19      | A5 (SCL) | [Steering wheel sensor](###Steering) (SCL) | I2C - Serial Clock                                                                   |
 | 22      | A8       | CAM sensor                                 | CAM sensor signal 8V->3V step down                                    |
-| 31      | CTX3     | Normally close push buttons           | Push button 1                                                              |
-| 32      | OUT1B    | Normally close push buttons           | Push button 2                                                              |
+| 31      | CTX3     | Normally close push buttons           | Push button 1 - Shift Up/Neutral                                                             |
+| 32      | OUT1B    | Normally close push buttons           | Push button 2 - Shift Down                                                             |
 | 40      | A16      | Stepped-down 12V supply     | 1/5 of 12V Battery (Analogue)                                                        |
 
 ### Wheel Sensor

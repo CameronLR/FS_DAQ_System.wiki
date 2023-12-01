@@ -38,7 +38,7 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 40      | A16      | Stepped-down 12V supply     | 1/5 of 12V Battery (Analogue)                                                        |
 
 ### Wheel Sensor
-For the wheel sensor a [GS1005?](https://docs.rs-online.com/fb25/0900766b8110a251.pdf) hall-effect sensor
+For the wheel sensor a [GS1005](https://docs.rs-online.com/fb25/0900766b8110a251.pdf) hall-effect sensor
 
 ### Steering Wheel Sensor
 For the steering wheel sensor a [WitMotion](https://www.wit-motion.com/6-axis/witmotion-wt61-6-axis-ahrs-sensor-digital.html) WT61 6-axis gyroscope is used

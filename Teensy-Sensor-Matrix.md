@@ -30,7 +30,7 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 18      | A4 (SDA) | [Steering wheel sensor](###Steering) (SDA) | I2C - Serial Data                                                                    |
 | 19      | A5 (SCL) | [Steering wheel sensor](###Steering) (SCL) | I2C - Serial Clock                                                                   |
 | 22      | A8       | CAM sensor                                 | CAM sensor signal 5V->3V step down                                    |
-| 23      | A9       | Gear position sensor (###Gear Position Sensor)                                 | Gear sensor signal 5V->3V step down                                    |
+| 23      | A9       | [Gear position sensor](###Gear)                                 | Gear sensor signal 5V->3V step down                                    |
 | 28      | RX7      | [LCD](###LCD) UART                            | NX4024T032 (TX)                                                            |
 | 29      | TX7      | [LCD](###LCD) UART                            | NX4024T032 (RX)                                                            |
 | 31      | CTX3     | Normally close push buttons           | Push button 1 - Shift Up/Neutral                                                             |

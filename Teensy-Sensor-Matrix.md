@@ -21,10 +21,10 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 11      | MOSI     | [RF Module] SPI - MOSI                         | nRF24L01 (MOSI)                                                   |
 | 12      | MISO     | [RF Module] SPI - MISO                         | nRF24L01 (MISO)                                                   |
 | 13      | SCK      | [RF Module] SPI - SCK                          | nRF24L01 (SCK)                                                    |
-| 14      | A0       | [Damper sensor FR](Damper Sensor)            | Damper sensor (Analogue)                                               |
-| 15      | A1       | [Damper sensor FL](Damper Sensor)             | Damper sensor (Analogue)                                             |
-| 20      | A6       | [Damper sensor RL](Damper Sensor)             | Damper sensor (Analogue)                                           |
-| 21      | A7       | [Damper sensor RR](Damper Sensor)             | Damper sensor (Analogue)                                             |
+| 14      | A0       | [Damper sensor FR](###Damper)            | Damper sensor (Analogue)                                               |
+| 15      | A1       | [Damper sensor FL](###Damper)             | Damper sensor (Analogue)                                             |
+| 20      | A6       | [Damper sensor RL](###Damper)             | Damper sensor (Analogue)                                           |
+| 21      | A7       | [Damper sensor RR](###Damper)             | Damper sensor (Analogue)                                             |
 | 16      | A2 (SCL1)    | [Whole car gyroscope/accelerometer] (SCL)           | I2C - Serial Clock                                       |
 | 17      | A3 (SDA1)    | [Whole car gyroscope/accelerometer] (SDA)           | I2C - Serial Data                                        |
 | 18      | A4 (SDA) | [Steering wheel sensor](###Steering) (SDA) | I2C - Serial Data                                                                    |

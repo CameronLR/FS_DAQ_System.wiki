@@ -38,7 +38,7 @@ In the `FS_DAQ_System` the Teensy MCU is used to interact with all the car's sen
 | 40      | A16      | Stepped-down 12V supply     | 1/5 of 12V Battery (Analogue)                                                        |
 
 ### Wheel Sensor
-For the wheel sensor a [GS1005](https://docs.rs-online.com/fb25/0900766b8110a251.pdf) hall-effect sensor
+For each of the wheels a [GS1005](https://docs.rs-online.com/fb25/0900766b8110a251.pdf) hall-effect gear tooth speed sensor is used
 
 ### Steering Wheel Sensor
 For the steering wheel sensor a [WitMotion](https://www.wit-motion.com/6-axis/witmotion-wt61-6-axis-ahrs-sensor-digital.html) WT61 6-axis gyroscope is used
@@ -51,3 +51,6 @@ For the GPS module an [Adafruit](https://www.adafruit.com/product/746) Ultimate 
 
 ### Gear Position Sensor
 For the gear position sensor a generic hall effect sensor that has been rebranded by KTM is used
+
+### Damper Sensor
+For each of the dampers (the suspension links) an [aim](https://www.aimshop.com/products/aim-car-suspension-potentiometer-rose-joint-fitting?currency=GBP&utm_source=google&utm_medium=cpc&utm_campaign=google%2Bshopping&gad_source=1&gclid=CjwKCAiAjrarBhAWEiwA2qWdCFmZoYrFiv3uzNb19yV4XbV9mcAZJrx2shpcamKH4P-vp2nDDdwZyBoCzYMQAvD_BwE) potentiometer is used
